@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="icons/icon48.png" alt="" />
+      <div><div class="brand">LectureSnap</div><div class="sub">Clean board capture</div></div>
+      <span class="pill" id="conn">…</span>
+    </header>
+
+    <section id="connect" class="card hidden">
+      <h3>Connect to your account</h3>
+      <p>Open the LectureSnap web app → <b>Extension</b> page, copy the connection code and paste it here.</p>
+      <textarea id="code" rows="3" placeholder="Paste connection code"></textarea>
+      <button id="save">Connect</button>
+      <div class="err" id="connErr"></div>
+    </section>
+
+    <section id="main" class="hidden">
+      <div class="card">
+        <div class="row"><span class="label">This tab</span><span class="pill" id="tabState">—</span></div>
+        <div class="title" id="vtitle">Open a YouTube lecture</div>
+        <div class="meter"><i id="occBar"></i></div>
+        <div class="row small"><span id="occTxt">Teacher in frame: —</span><span id="pages">0 pages</span></div>
+        <div class="btns">
+          <button id="toggle" disabled>Start capture</button>
+          <button id="snap" class="ghost" disabled>Snap now</button>
+        </div>
+      </div>
+      <div class="card hint">
+        Capture runs while the video plays. A page is saved when the board is cleared or turned — using the frame
+        where the teacher blocked the least, plus a teacher-free composite.
+      </div>
+      <div class="row foot">
+        <a id="dash" target="_blank">Open dashboard ↗</a>
+        <button id="disconnect" class="link">Disconnect</button>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

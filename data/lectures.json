@@ -1,0 +1,24 @@
+[
+  {
+    "id": "e3f22333-b5cb-431b-8fc0-07e0ecfcff6b",
+    "user_id": "user_3LUpaIo0cyjNJa7LZISUdDaVY9c",
+    "video_id": "dQw4w9WgXcQ",
+    "title": "Physics 101 \u2014 Newton laws",
+    "channel": "Test Prof",
+    "notes": "# Physics 101 \u2014 Newton Laws\n\n## Overview of Newton's Laws and Integration\nThe lecture notes correlate several numbered \"Newton laws\" (0 through 7) with the fundamental force equation and specific examples of the power rule for integration.\n\n### General Force Equation\nIn every instance listed, the primary physical relationship is defined as:\n* **$F = m \\cdot a$**\n  *(Force equals mass times acceleration)*\n\n---\n\n### Laws and Associated Integrals\nEach law is paired with a specific application of the integral power rule: $\\int x^n \\, dx = \\frac{x^{n+1}}{n+1}$.\n\n* **Newton Law 0**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^0 \\, dx = \\frac{x^1}{1}$\n* **Newton Law 1**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^1 \\, dx = \\frac{x^2}{2}$\n* **Newton Law 2**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^2 \\, dx = \\frac{x^3}{3}$\n* **Newton Law 3**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^3 \\, dx = \\frac{x^4}{4}$\n* **Newton Law 4**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^4 \\, dx = \\frac{x^5}{5}$\n* **Newton Law 5**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^5 \\, dx = \\frac{x^6}{6}$\n* **Newton Law 6**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^6 \\, dx = \\frac{x^7}{7}$\n* **Newton Law 7**\n  * Force: $F = m \\cdot a$\n  * Integral: $\\int x^7 \\, dx = \\frac{x^8}{8}$\n\n---\n\n### Key Takeaways\n* **Constant Formula:** The formula $F = m \\cdot a$ is presented as a constant across all entries labeled Newton Law 0 through 7.\n* **Integration Pattern:** The notes demonstrate the mathematical pattern for integrating powers of $x$, where the exponent increases by 1 and is divided by the new exponent value.",
+    "notes_updated_at": "2026-11-01T07:53:15.854621+00:00",
+    "created_at": "2026-11-01T07:36:03.256903+00:00",
+    "updated_at": "2026-11-01T07:50:58.107025+00:00"
+  },
+  {
+    "id": "d6296668-41a8-4021-904d-926008c5fcf6",
+    "user_id": "user_3LUpmHTuGkyKZhC36E8MNGbPtuq",
+    "video_id": "GLEZZdGwuXU",
+    "title": "ELECTRIC CHARGES AND FIELDS in One Shot: All Concepts & PYQs Covered | JEE Main & Advanced",
+    "channel": "JEE Wallah",
+    "notes": "",
+    "notes_updated_at": null,
+    "created_at": "2026-11-01T07:39:46.741165+00:00",
+    "updated_at": "2026-11-01T07:41:28.548742+00:00"
+  }
+]

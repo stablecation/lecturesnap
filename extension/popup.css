@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;width:360px;background:#0B0F19;color:#e2e8f0;font:13px/1.45 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{padding:14px;display:flex;flex-direction:column;gap:12px}
+header{display:flex;align-items:center;gap:10px}
+header img{width:32px;height:32px;border-radius:8px}
+.brand{font-weight:800;letter-spacing:.01em}.sub{color:#64748b;font-size:11px}
+header .pill{margin-left:auto}
+.pill{font:600 10px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:999px;border:1px solid #334155;color:#94a3b8}
+.pill.ok{color:#34d399;border-color:rgba(52,211,153,.35);background:rgba(16,185,129,.08)}
+.pill.warn{color:#fbbf24;border-color:rgba(251,191,36,.35);background:rgba(245,158,11,.08)}
+.pill.live{color:#a5b4fc;border-color:rgba(129,140,248,.4);background:rgba(99,102,241,.1)}
+.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:12px}
+h3{margin:0 0 6px;font-size:14px}p{margin:0 0 10px;color:#94a3b8;font-size:12px}
+textarea{width:100%;background:#0B0F19;border:1px solid #334155;border-radius:8px;color:#e2e8f0;padding:8px;font:11px ui-monospace,monospace;resize:none}
+textarea:focus{outline:none;border-color:#6366f1}
+button{font:600 12px ui-sans-serif,system-ui;border:0;border-radius:999px;padding:8px 14px;cursor:pointer;background:#4f46e5;color:#fff;transition:background-color .15s}
+button:hover{background:#6366f1}button:disabled{opacity:.4;cursor:not-allowed}
+button.ghost{background:#1e293b;border:1px solid #334155;color:#cbd5e1}button.ghost:hover{background:#273449}
+button.link{background:none;color:#64748b;padding:0}button.link:hover{color:#fca5a5}
+#save{margin-top:8px;width:100%}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.label{color:#64748b;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.title{margin:8px 0;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meter{height:6px;background:#1e293b;border-radius:6px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:#fbbf24;transition:width .3s}
+.small{margin-top:6px;font:11px ui-monospace,monospace;color:#94a3b8}
+.btns{display:flex;gap:8px;margin-top:12px}.btns button{flex:1}
+.hint{color:#94a3b8;font-size:11.5px}
+.foot a{color:#a5b4fc;text-decoration:none;font-size:12px}
+.err{color:#fca5a5;font-size:11px;margin-top:6px}
+.hidden{display:none}

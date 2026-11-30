@@ -1,0 +1,163 @@
+{
+  "appName": "LectureSnap AI",
+  "appType": "saas_app",
+  "designContext": "Web SaaS App (Dashboard & Lecture Workspace) + Chrome Extension (360px Popup & YouTube Floating Overlay)",
+  "emotionalTone": "Tactical precision, academic clarity, high-focus productivity, cutting-edge AI board reconstruction",
+  "theme": {
+    "defaultTheme": "dark",
+    "themeToggle": true,
+    "archetype": "THE PERFORMANCE PRO / CYBER PRECISION",
+    "colors": {
+      "background": {
+        "page": "bg-[#0B0F19]",
+        "surface": "bg-[#111827]",
+        "card": "bg-[#1E293B]/80",
+        "cardHover": "hover:bg-[#1E293B]",
+        "glass": "backdrop-blur-xl bg-[#0F172A]/70 border border-slate-700/50"
+      },
+      "text": {
+        "primary": "text-slate-100",
+        "secondary": "text-slate-400",
+        "muted": "text-slate-500",
+        "accent": "text-indigo-400"
+      },
+      "accent": {
+        "primary": "bg-indigo-600 hover:bg-indigo-500 text-white",
+        "secondary": "bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700",
+        "success": "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20",
+        "warning": "bg-amber-500/10 text-amber-400 border border-amber-500/20",
+        "aiGlow": "from-indigo-500 via-purple-500 to-pink-500"
+      },
+      "status": {
+        "unobstructed": "text-emerald-400 bg-emerald-950/40 border-emerald-800",
+        "obstructed": "text-amber-400 bg-amber-950/40 border-amber-800",
+        "aiProcessed": "text-indigo-400 bg-indigo-950/40 border-indigo-800"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "headings": "Plus Jakarta Sans, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight",
+      "h2": "text-2xl sm:text-3xl font-bold tracking-tight",
+      "h3": "text-lg sm:text-xl font-semibold",
+      "h4": "text-base font-semibold",
+      "body": "text-sm sm:text-base leading-relaxed text-slate-300",
+      "small": "text-xs text-slate-400 font-medium"
+    }
+  },
+  "layoutAndGrids": {
+    "dashboardGrid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+    "lectureWorkspaceLayout": "grid grid-cols-1 lg:grid-cols-12 gap-6 h-[calc(100vh-5rem)]",
+    "gallerySection": "lg:col-span-7 flex flex-col gap-4 overflow-y-auto pr-2",
+    "notesSection": "lg:col-span-5 flex flex-col gap-4 bg-[#111827] border border-slate-800 rounded-xl p-5 overflow-y-auto",
+    "extensionPopupWidth": "w-[360px] min-h-[520px] bg-[#0B0F19] text-slate-100 p-4 border border-slate-800 rounded-xl shadow-2xl"
+  },
+  "keyPagesAndFlows": [
+    {
+      "page": "Authentication",
+      "route": "/login & /register",
+      "features": ["Email/Password login", "JWT token storage", "Demo mode fill options", "Sleek glassmorphism form card"]
+    },
+    {
+      "page": "Dashboard",
+      "route": "/",
+      "features": [
+        "Header with user info, extension sync status badge, search bar & New Lecture import URL modal",
+        "Stats row: Total lectures captured, total clean board pages saved, time saved estimation",
+        "Lecture grid: YouTube video thumbnail, title, channel name, page count, AI teacher removal status, date created",
+        "Quick action dropdown: View lecture notes, export PDF, delete lecture"
+      ]
+    },
+    {
+      "page": "Lecture Workspace & Gallery",
+      "route": "/lecture/:id",
+      "features": [
+        "Header with YouTube title, back button, Export PDF button, Extension Sync status",
+        "YouTube video embed player with timestamp synchronization",
+        "Board Snapshot Gallery (Grid of captured board pages at peak clear visibility): Timestamp tags, teacher occlusion level indicator (e.g., '0% Occlusion - Perfect')",
+        "Per-snapshot AI Actions: 'AI Remove Teacher' (reconstruct hidden board content), 'Jump to YouTube timestamp', Delete snapshot",
+        "Full-screen Lightbox view with zoom and pan for high-resolution mathematical equations / code reading",
+        "AI Study Notes Panel: Tabbed view (Markdown Rendered Notes, Key Formulas & Theorems, Action Summary, Searchable transcript excerpt)",
+        "PDF Generator & Exporter: Instant formatted document containing clean board images + structured markdown notes"
+      ]
+    },
+    {
+      "page": "Chrome Extension Installer & Setup Guide",
+      "route": "/extension",
+      "features": [
+        "Download Unpacked Zip button",
+        "Interactive Step-by-Step setup guide (Developer Mode -> Load Unpacked)",
+        "Token Connect Key for fast authorization",
+        "Live Extension API connectivity test status indicator"
+      ]
+    },
+    {
+      "page": "Chrome Extension Popup UI Component",
+      "route": "Embedded in /extension or standalone test preview",
+      "features": [
+        "360px fixed width layout",
+        "Active YouTube Tab detector badge",
+        "Live Smart Capture Controls: Start Auto-Capture / Pause / Trigger Manual Page Snap",
+        "Real-time Teacher Occlusion Meter (e.g. 'Teacher in frame: 85% -> Waiting for clear view')",
+        "Captured board page counter",
+        "Direct link to open web dashboard workspace"
+      ]
+    }
+  ],
+  "imageUrls": [
+    {
+      "category": "lecture_chalkboard_1",
+      "url": "https://images.unsplash.com/photo-1511629091441-ee46146481b6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHw0fHx1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGNoYWxrYm9hcmR8ZW58MHx8fHwxNzkzNTE3ODg3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Professor writing physics equations on classroom blackboard"
+    },
+    {
+      "category": "board_equations_clean",
+      "url": "https://images.unsplash.com/photo-1453733190371-0a9bedd82893?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwzfHx1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGNoYWxrYm9hcmR8ZW58MHx8fHwxNzkzNTE3ODg3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Clean written mathematical equations on board"
+    },
+    {
+      "category": "student_notes_laptop",
+      "url": "https://images.unsplash.com/photo-1615914143778-1a1a6e50c5dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwdGFraW5nJTIwbm90ZXMlMjBsYXB0b3B8ZW58MHx8fHwxNzkzNTE3ODkwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Student writing notes while studying with laptop"
+    },
+    {
+      "category": "classroom_lecture_audience",
+      "url": "https://images.unsplash.com/photo-1561089489-f13d5e730d72?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGNoYWxrYm9hcmR8ZW58MHx8fHwxNzkzNTE3ODg3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Lecture hall with students watching board presentation"
+    }
+  ],
+  "testingAttributesConvention": {
+    "rule": "Every interactive and key informational UI element MUST have a kebab-case data-testid attribute.",
+    "examples": [
+      "data-testid=\"login-submit-button\"",
+      "data-testid=\"lecture-card-item\"",
+      "data-testid=\"add-lecture-button\"",
+      "data-testid=\"ai-remove-teacher-button\"",
+      "data-testid=\"export-pdf-button\"",
+      "data-testid=\"extension-download-zip-button\"",
+      "data-testid=\"extension-capture-start-button\"",
+      "data-testid=\"lightbox-snapshot-image\""
+    ]
+  },
+  "instructionsToMainAgent": [
+    "Use JavaScript (.js and .jsx) files. Do NOT use TypeScript (.tsx) files as project configuration uses .js.",
+    "Ensure header and navigation bars have solid/glassmorphic semi-opaque background (never transparent) to avoid text overlap.",
+    "Ensure complete responsive layout: mobile grid fallback, max image height max-h-[80vh] on mobile.",
+    "For PDF generation, use html2pdf.js or jspdf / html2canvas in frontend to create polished lecture hand-out PDFs.",
+    "Implement mock AI teacher removal with an elegant side-by-side or slider comparison showing 'Before (Teacher in frame)' and 'After (Inpainted AI clean board)'.",
+    "Provide interactive extension popup simulator on the web app so users can test extension functionality directly in the browser.",
+    "Include toast notifications (Sonner) for actions like 'AI Teacher Removed', 'Snapshot Captured', 'PDF Exported', 'Key Copied'."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "antiSlopDesign": "Avoid generic centered layouts and basic white card slop. Use layered dark slate panels, glassmorphism borders, neon status pills, and high density content regions.",
+    "transitions": "Never use transition: all. Specify individual properties (e.g. transition-colors duration-200, transition-transform duration-150).",
+    "spacing": "Maintain clean generous padding inside bordered containers (p-6 or p-8) to eliminate text collision.",
+    "noEmojisForIcons": "Do NOT use emoji characters like 🤖, 🧠, 💡 for UI icons. Use Lucide-react or Phosphor React icons instead.",
+    "dataTestIdMandatory": "ALL buttons, links, tabs, input fields, dropdown items, and stats badges MUST include explicit data-testid attributes."
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "user_id": "user_3LUpmHTuGkyKZhC36E8MNGbPtuq",
+    "created_at": "2026-11-01T07:47:58.410452+00:00",
+    "email": "debmalyabiswas011@gmail.com",
+    "role": "member",
+    "env": "preview"
+  },
+  {
+    "user_id": "user_3LUr5XLIg0IX7jNhgeveSI25pPH",
+    "created_at": "2026-11-01T07:48:25.514441+00:00",
+    "email": "admin+clerk_test@example.com",
+    "role": "admin",
+    "env": "preview"
+  },
+  {
+    "user_id": "user_3LUpaIo0cyjNJa7LZISUdDaVY9c",
+    "created_at": "2026-11-01T07:48:25.876796+00:00",
+    "email": "student+clerk_test@example.com",
+    "role": "member",
+    "env": "preview"
+  },
+  {
+    "user_id": "user_3LUqL9Ja6z7F3PQ1gwYRZfREo7E",
+    "created_at": "2026-11-01T07:49:47.946402+00:00",
+    "email": "student2+clerk_test@example.com",
+    "role": "member",
+    "env": "preview"
+  }
+]
